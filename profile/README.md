@@ -2,7 +2,7 @@
 
 <p align="center">O CorrerIA junta a agenda, as tarefas, o dinheiro, as compras, o inventário, as anotações e os filmes, com uma IA que conhece tudo isso e resolve com você. Funciona com o Home Assistant ou sem ele, e os seus dados ficam com você.</p>
 
-<p align="center"><b><a href="https://github.com/CorrerIA-Code/CorrerIA">Conhecer o CorrerIA</a></b> &nbsp;·&nbsp; <a href="https://github.com/CorrerIA-Code/CorrerIA#instalar">Instalar</a> &nbsp;·&nbsp; <a href="https://github.com/CorrerIA-Code/CorrerIA/blob/main/docs/README.md">Documentação</a></p>
+<p align="center"><b><a href="https://correria-code.github.io/CorrerIA/">Conhecer o CorrerIA</a></b> &nbsp;·&nbsp; <a href="https://github.com/CorrerIA-Code/CorrerIA#instalar">Instalar</a> &nbsp;·&nbsp; <a href="https://github.com/CorrerIA-Code/CorrerIA/blob/main/docs/README.md">Documentação</a></p>
 
 <table>
 <tr>
