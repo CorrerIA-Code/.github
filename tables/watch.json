@@ -36,6 +36,12 @@
    "url": "https://brasilindicadores.com.br/icms/",
    "fingerprint": "a803afde2ca4fd4125719878f55f1a05f2d0e70e02ef1b25f2479e88ba547c7c",
    "since": "2026-12-29"
+  },
+  "tax-education": {
+   "title": "Receita Federal: os limites anuais do imposto de renda de 2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+   "fingerprint": "b4f0c770219914462ba99a762768fd6a8918c7f6efd1631a15154d375d8aa53f",
+   "since": "2026-12-29"
   }
  }
 }
