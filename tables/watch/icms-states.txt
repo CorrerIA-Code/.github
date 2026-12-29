@@ -1,0 +1,27 @@
+AC | Acre | Norte | 19% | — | 19%
+AL | Alagoas | Nordeste | 19% | +1% (FECOEP) | 20%
+AM | Amazonas | Norte | 20% | — | 20%
+AP | Amapá | Norte | 18% | — | 18%
+BA | Bahia | Nordeste | 20,5% | — | 20,5%
+CE | Ceará | Nordeste | 20% | — | 20%
+DF | Distrito Federal | Centro-Oeste | 20% | — | 20%
+ES | Espírito Santo | Sudeste | 17% | — | 17%
+GO | Goiás | Centro-Oeste | 19% | — | 19%
+MA | Maranhão | Nordeste | 23% | — | 23%
+MG | Minas Gerais | Sudeste | 18% | — | 18%
+MS | Mato Grosso do Sul | Centro-Oeste | 17% | — | 17%
+MT | Mato Grosso | Centro-Oeste | 17% | — | 17%
+PA | Pará | Norte | 19% | — | 19%
+PB | Paraíba | Nordeste | 20% | — | 20%
+PE | Pernambuco | Nordeste | 20,5% | — | 20,5%
+PI | Piauí | Nordeste | 22,5% | — | 22,5%
+PR | Paraná | Sul | 19,5% | — | 19,5%
+RJ | Rio de Janeiro | Sudeste | 20% | +2% (FECP) | 22%
+RN | Rio Grande do Norte | Nordeste | 20% | — | 20%
+RO | Rondônia | Norte | 19,5% | — | 19,5%
+RR | Roraima | Norte | 20% | — | 20%
+RS | Rio Grande do Sul | Sul | 17% | — | 17%
+SC | Santa Catarina | Sul | 17% | — | 17%
+SE | Sergipe | Nordeste | 19% | +1% (FECOEP) | 20%
+SP | São Paulo | Sudeste | 18% | — | 18%
+TO | Tocantins | Norte | 20% | — | 20%

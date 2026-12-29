@@ -1,0 +1,41 @@
+{
+ "checked": "2026-12-29",
+ "pages": {
+  "vaccines-instruction": {
+   "title": "Instrução Normativa do Calendário Nacional de Vacinação",
+   "url": "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf",
+   "fingerprint": "b98b6b0f566200075af752da0535559cdc532f2aa43d669ede32e47d29923393",
+   "since": "2026-12-29"
+  },
+  "vaccines-list": {
+   "title": "Publicações de vacinação do Ministério da Saúde (a instrução do ano que vem)",
+   "url": "https://www.gov.br/saude/pt-br/vacinacao/publicacoes",
+   "fingerprint": "235a91fc265fe07a95222ac0d53f5e1666a247023ebf0d0916617bb943a40eae",
+   "since": "2026-12-29"
+  },
+  "tax-investments": {
+   "title": "Receita Federal: imposto sobre os rendimentos de capital em 2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+   "fingerprint": "e8b0a34d9b38684df0081ef229ac99475b97274a4977ef820e45333fe4e811a7",
+   "since": "2026-12-29"
+  },
+  "tax-years": {
+   "title": "Receita Federal: as tabelas de cada ano (a do ano que vem)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas",
+   "fingerprint": "1ecde49928edd94df360573aa878d5c6e28022e69dec1940a1887612a8c60708",
+   "since": "2026-12-29"
+  },
+  "icms-columns": {
+   "title": "Anvisa: as alíquotas que a planilha de preços tem",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos",
+   "fingerprint": "99c2d7df0d978a02cc863cb66962ed038ca9f52a1bb01a8db8744423f608986e",
+   "since": "2026-12-29"
+  },
+  "icms-states": {
+   "title": "Brasil Indicadores: o ICMS geral de cada estado (não é fonte oficial: confira na lei do estado)",
+   "url": "https://brasilindicadores.com.br/icms/",
+   "fingerprint": "a803afde2ca4fd4125719878f55f1a05f2d0e70e02ef1b25f2479e88ba547c7c",
+   "since": "2026-12-29"
+  }
+ }
+}
