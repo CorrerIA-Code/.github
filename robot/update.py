@@ -25,6 +25,7 @@ import google_limits
 import holidays
 import links
 import official_sites
+import openrouter_limits
 import popular_pharmacy
 import receipt_portals
 import treasury
@@ -346,6 +347,27 @@ def run_receipt_portals(folder, today, save, update=receipt_portals.update):
     return issues, [], f"{name}: {', '.join(changed)}"[:300] if table else ""
 
 
+def run_openrouter(folder, today, save, update=openrouter_limits.update):
+    """(as issues, o que não deu para ler, a frase do commit)."""
+    name, before = openrouter_limits.NAME, load(folder, "openrouter-limits")
+    try:
+        table, changed, has_automatic = update(before, today)
+    except fetch.WrongPage as e:
+        say(f"{name}: ficam os de antes. {e}")
+        return [{"mark": f"openrouter-limits {today[:7]} {watch.fingerprint(str(e))[:16]}", "title": f"{name}: não entendi a página",
+                 "body": f"**Onde:** {openrouter_limits.SOURCE}\n\nContinuam valendo os limites de antes.\n\n{quote(str(e))}\n\n**O que fazer:** abra a página. Se ela mudou de forma, o `robot/openrouter_limits.py` precisa aprender a nova."}], [], ""
+    except fetch.FetchError as e:
+        say(f"{name}: não li. {e}")
+        return [], [f"{name}: {e}"], ""
+    say(f"{name}: {', '.join(changed) or 'sem mudança'}")
+    if table and save:
+        write(os.path.join(folder, "openrouter-limits.json"), json.dumps(table, ensure_ascii=False, indent=1) + "\n")
+    model = before["data"]["automatico"]
+    issues = [] if has_automatic else [{"mark": f"openrouter-limits {model}", "title": f"O OpenRouter não tem mais o {model}",
+                                       "body": f"É o modelo do **Grátis automático**, e ele saiu da lista em {openrouter_limits.MODELS}.\n\n**O que fazer:** veja no site do OpenRouter qual entrou no lugar e ponha em `automatico`, na `tables/openrouter-limits.json`, com o dia de hoje em `updated`."}]
+    return issues, [], f"{name}: {', '.join(changed)}"[:300] if table else ""
+
+
 def run_banks(folder, today, save, banks=central_bank.banks, domains=central_bank.verified_domains):
     """Os bancos da banks.json continuam em funcionamento? (as issues, o que não deu para ler, a frase do commit)."""
     before = load(folder, "banks")
@@ -437,7 +459,7 @@ def sources(folder):
     pages |= {name: (url or load(folder, tables[0])["source"], tables) for name, tables, _, url, _ in watch.PAGES}
     pages |= {CHROME: (weekly_numbers.CHROME, ("browser",)), RATES: (weekly_numbers.BANK.format(weekly_numbers.SERIES["cdi"]), ("starting-rates",))}
     return {**pages, PHARMACY: (popular_pharmacy.START, ("popular-pharmacy",)), AIRPORTS: (airports.SOURCE, ("airports",)), HOLIDAYS: (holidays.API.format(datetime.date.today().year), ("holidays",)), ANDROID: (android_levels.VERSIONS, ()),
-            TREASURY: (treasury.SITE, ("service-addresses",)), receipt_portals.NAME: (receipt_portals.SOURCE, ("receipt-portals",)), BANKS: (central_bank.SOURCE, ("banks",)), LINKS: (links.HOME, links.TABLES), FUNDS: (cvm_funds.SITE, ("service-addresses",))}
+            TREASURY: (treasury.SITE, ("service-addresses",)), receipt_portals.NAME: (receipt_portals.SOURCE, ("receipt-portals",)), openrouter_limits.NAME: (openrouter_limits.SOURCE, ("openrouter-limits",)), BANKS: (central_bank.SOURCE, ("banks",)), LINKS: (links.HOME, links.TABLES), FUNDS: (cvm_funds.SITE, ("service-addresses",))}
 
 
 def neglected(folder, pages):
@@ -500,7 +522,7 @@ def settle(pending, failed, today, pages):
 # {o que diz quando não consegue ler: como lê}, uma vez por semana. Os limites do Google, os sites oficiais, os códigos e a vigia têm várias páginas, e cada uma é tentada à parte
 CHROME, RATES = "Versão do Chrome", "Índices de partida"
 WEEKLY = {CHROME: run_number("browser", CHROME, lambda today: {"chrome": weekly_numbers.chrome()}), RATES: run_number("starting-rates", RATES, weekly_numbers.rates), PHARMACY: run_popular_pharmacy, AIRPORTS: run_airports, HOLIDAYS: run_holidays, ANDROID: run_android, TREASURY: run_treasury,
-          receipt_portals.NAME: run_receipt_portals, BANKS: run_banks, LINKS: run_links, FUNDS: run_funds}
+          receipt_portals.NAME: run_receipt_portals, openrouter_limits.NAME: run_openrouter, BANKS: run_banks, LINKS: run_links, FUNDS: run_funds}
 
 
 def main(args=None):

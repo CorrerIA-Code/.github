@@ -18,6 +18,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `allergens.json` | Os alimentos das alergias, da Anvisa, com as palavras de cada um | CronologIA e EconomIA |
 | `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, GerencIA, OdisseIA e o site |
 | `google-limits.json` | O que cada serviço do Google dá de graça | CorrerIA, EconomIA, InventarIA e OdisseIA |
+| `openrouter-limits.json` | Os limites grátis do OpenRouter e o nome do modelo automático | CorrerIA |
 | `domestic-worker.json` | O dia em que vence a guia do eSocial | CronologIA |
 | `peak-hours.json` | A hora mais cara da luz em cada distribuidora | GerencIA |
 | `holidays.json` | As datas dos feriados nacionais, para quando a BrasilAPI não responde | CronologIA, GerencIA e ResolvIA |

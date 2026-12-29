@@ -29,6 +29,7 @@ nenhum desses caminhos não passa no teste do repositório CorrerIA, e o robô t
 | `starting-rates.json` | na quarta, o CDI, a Selic, o IPCA e a TR de partida, do Banco Central |
 | `holidays.json` | na quarta, compara com a BrasilAPI os feriados deste ano e dos dois que vêm, e abre uma issue quando uma data não bate |
 | `receipt-portals.json` | na quarta, onde cada estado mostra a nota do consumidor pela chave, da lista do ENCAT: o endereço que mudou entra sozinho, se é do governo do próprio estado; vigia também a lista do QR Code, que diz antes quem vai mudar |
+| `openrouter-limits.json` | na quarta, os limites grátis do OpenRouter, da página dele, e se o modelo automático continua na lista |
 | `banks.json` | na quarta, vê se cada banco continua nos dados abertos do Banco Central: o que sumiu vira issue |
 | `receipt-portals.json`, `banks.json`, `stores.json`, `subscriptions.json` | na quarta, abre cada endereço: os que morreram viram uma issue só, com a lista. Nenhum é trocado sozinho |
 | `popular-pharmacy.json` | acha o PDF mais novo do Ministério da Saúde, lê, confere e faz o commit sozinho |
