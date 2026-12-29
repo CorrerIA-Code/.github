@@ -36,6 +36,11 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `suggested-names.json` | Os nomes de milhas, níveis de conta e clubes de loja | EconomIA e GerencIA |
 | `robot-walls.json` | Os sinais de que um site barrou o programa | CorrerIA e EconomIA |
 | `starting-models.json` | O modelo de uma chave nova e o melhor custo-benefício | CorrerIA |
+| `receipt-portals.json` | Onde cada estado mostra a nota do consumidor pela chave | CorrerIA e InventarIA |
+| `banks.json` | Os bancos mais comuns e a página de ofertas de cada um | GerencIA |
+| `subscriptions.json` | As assinaturas e a página de preços de cada uma | GerencIA |
+| `stores.json` | As lojas da internet e os clubes com frete grátis | EconomIA |
+| `known-networks.json` | As redes do Claude e da Cloudflare, para o Avisar acesso estranho | CorrerIA |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
 
