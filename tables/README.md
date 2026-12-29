@@ -21,7 +21,13 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `domestic-worker.json` | O dia em que vence a guia do eSocial | CronologIA |
 | `peak-hours.json` | A hora mais cara da luz em cada distribuidora | GerencIA |
 | `holidays.json` | As datas dos feriados nacionais, para quando a BrasilAPI não responde | CronologIA, GerencIA e ResolvIA |
+| `ai-models.json` | O dia em que cada modelo do Claude, do Gemini e do ChatGPT sai do ar, e quem entra no lugar | CorrerIA e EconomIA |
+| `scam-signs.json` | Os sites oficiais das marcas que os golpes mais imitam, e os encurtadores de link | CorrerIA |
+| `whatsapp-price.json` | Quantas respostas o WhatsApp dá de graça e quanto custa cada uma depois | CorrerIA |
+| `amazon-app.json` | O código e as versões do aplicativo da Amazon, para a Alexa e o Kindle | CorrerIA e OdisseIA |
+| `store-codes.json` | Os códigos dos programas das lojas de jogos | OdisseIA |
+| `consumer-law.json` | Os prazos do Código do Consumidor | InventarIA e ResolvIA |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
 
-O [robô](../robot/README.md) confere as fontes: os preços das IAs, todo dia; a Farmácia Popular, os aeroportos e os limites do Google, toda quarta. Nas outras, abre um aviso quando algo muda. Se não consegue ler um site por 7 dias, abre um aviso também.
+O [robô](../robot/README.md) confere as fontes: os preços e o fim dos modelos das IAs, todo dia; a Farmácia Popular, os aeroportos, os limites do Google, os sites oficiais e os códigos dos aplicativos, toda quarta. Nas outras, abre um aviso quando algo muda. Se não consegue ler um site por 7 dias, abre um aviso também.
