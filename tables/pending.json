@@ -2,6 +2,9 @@
  "Consulta da nota em cada estado": {
   "since": "2026-12-29"
  },
+ "Tabela FIPE": {
+  "since": "2026-12-29"
+ },
  "receipt-portals-qr": {
   "since": "2026-12-29"
  }

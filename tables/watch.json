@@ -150,6 +150,36 @@
    "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/perguntas-e-respostas-arquivos/rotulagem-de-alergenicos.pdf/@@download/file",
    "fingerprint": "d39bd675e8924b685d2529e16d5c98969f1465b53cda88bb2dc6083fcd1738a8",
    "since": "2026-12-29"
+  },
+  "claude-version": {
+   "title": "Anthropic: a versão da API do Claude (o `provider_apis.py`, no CorrerIA)",
+   "url": "https://platform.claude.com/docs/en/api/versioning.md",
+   "fingerprint": "0564f94f1e2c3c341f664e16fb5c2f8af3eac5763ecf90e23902296f3e0aae48",
+   "since": "2026-12-29"
+  },
+  "claude-web-search": {
+   "title": "Anthropic: as versões da busca na internet do Claude (o `provider_apis.py`, no CorrerIA)",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool.md",
+   "fingerprint": "a6e678d748e248fc01265305562bb1592160387ec4a3c2ebf12329f3c5761c3d",
+   "since": "2026-12-29"
+  },
+  "claude-tool-search": {
+   "title": "Anthropic: as versões da busca de ferramentas do Claude (o `direct.py`, no CorrerIA)",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool.md",
+   "fingerprint": "aee8da7fbfd1463e96e3fc4d46adf0fbde3f3e9302e3b7122f64d00c32ef7cc3",
+   "since": "2026-12-29"
+  },
+  "brapi-plan": {
+   "title": "brapi: o que o plano grátis dá (o `stock_quotes.py`, no GerencIA)",
+   "url": "https://brapi.dev/pricing",
+   "fingerprint": "498231b2edda59251e33aebfd67900380f8661bccff0f1a36f1649d27d7d8918",
+   "since": "2026-12-29"
+  },
+  "pluggy-news": {
+   "title": "Pluggy: as novidades de cada mês, onde ela avisa o que vai acabar (o `pluggy.py`, no GerencIA)",
+   "url": "https://docs.pluggy.ai/changelog",
+   "fingerprint": "2036fa27f1633929d8088ff56a433a3bd1b25828a37a044e26805e93bded36b9",
+   "since": "2026-12-29"
   }
  }
 }
