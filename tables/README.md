@@ -2,7 +2,7 @@
 
 O que muda por lei, por lista do governo ou por imposto fica aqui, e não no código dos módulos do [CorrerIA](https://github.com/CorrerIA-Code/CorrerIA).
 
-Cada casa baixa uma cópia por semana e guarda no próprio sistema. Vale a mais nova. Sem internet, vale a que já está lá. Só desce: nenhum dado da casa é enviado.
+Cada casa baixa uma cópia por semana e guarda no próprio sistema. Vale a mais nova. Sem internet, vale a que já está lá.
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
