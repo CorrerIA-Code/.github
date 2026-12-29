@@ -1,0 +1,2 @@
+will have the cf-mitigated header present and set to challenge . This header can be leveraged
+For the cf-mitigated header, challenge is the only valid value

@@ -66,6 +66,42 @@
    "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html",
    "fingerprint": "5c17610571b6014c81b4413895591cf591942cf800d4c3189ed35098c6e031aa",
    "since": "2026-12-29"
+  },
+  "health-plan": {
+   "title": "ANS: em quantos dias o plano de saúde paga um reembolso",
+   "url": "https://www.gov.br/ans/pt-br/assuntos/consumidor/o-que-o-seu-plano-de-saude-deve-cobrir-1/reembolso",
+   "fingerprint": "898a432ceb946e96b720dd725d7b715c1fd151a5a460859ae74fe66c0406f3d2",
+   "since": "2026-12-29"
+  },
+  "savings-law": {
+   "title": "Câmara dos Deputados: quanto a poupança rende (Lei 8.177/1991, art. 12, II)",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8177-1-marco-1991-365113-normaatualizada-pl.html",
+   "fingerprint": "24d0f9e264fcf500c289ede1efb0b7a9e3179d4ec9acab84074f87ef4eea2f91",
+   "since": "2026-12-29"
+  },
+  "card-iof": {
+   "title": "Câmara dos Deputados: o IOF da compra no exterior com o cartão (Decreto 6.306/2007, art. 15-B, VII)",
+   "url": "https://www2.camara.leg.br/legin/fed/decret/2007/decreto-6306-14-dezembro-2007-566561-normaatualizada-pe.html",
+   "fingerprint": "63010c7e0a986f7fc7c9f4d19f4dbba65266425b57c296ccf4e7224ee7668a13",
+   "since": "2026-12-29"
+  },
+  "age-ratings": {
+   "title": "Ministério da Justiça: as portarias da classificação indicativa (uma nova pode criar uma faixa)",
+   "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1/paginas-classificacao-indicativa/legislacao",
+   "fingerprint": "f0bb100828f473a1aef2b65e0e1e4138d9367cd66892ec5befebfc7a8626f088",
+   "since": "2026-12-29"
+  },
+  "cloudflare-check": {
+   "title": "Cloudflare: como se reconhece uma página de verificação dela",
+   "url": "https://developers.cloudflare.com/cloudflare-challenges/challenge-types/challenge-pages/detect-response/",
+   "fingerprint": "f4555e9c666c697ce07a212335fbb699112fbeb19fc702333270e414debbfa07",
+   "since": "2026-12-29"
+  },
+  "gemini-terms": {
+   "title": "Google: o que os termos da Gemini API dizem do que ele faz com o que recebe, no nível grátis e no pago",
+   "url": "https://ai.google.dev/gemini-api/terms",
+   "fingerprint": "47aeef6cc1026e9901410e1abe9c63ee15251faa79613fa62676e5f5f73c0205",
+   "since": "2026-12-29"
   }
  }
 }
