@@ -16,8 +16,8 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `home-limits.json` | A partir de quanto o ar da casa e a terra do vaso pedem atenção | CorrerIA |
 | `bank-notices.json` | As palavras dos avisos dos bancos no celular | GerencIA |
 | `allergens.json` | Os alimentos das alergias, da Anvisa, com as palavras de cada um | CronologIA e EconomIA |
-| `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, GerencIA, OdisseIA e o site |
-| `google-limits.json` | O que cada serviço do Google dá de graça | CorrerIA, EconomIA, InventarIA e OdisseIA |
+| `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, EconomIA, GerencIA, InventarIA, OdisseIA e o site |
+| `google-limits.json` | O que o Google, o TomTom e a OMDb dão de graça | CorrerIA, EconomIA, InventarIA e OdisseIA |
 | `openrouter-limits.json` | Os limites grátis do OpenRouter e o nome do modelo automático | CorrerIA |
 | `domestic-worker.json` | O dia em que vence a guia do eSocial | CronologIA |
 | `peak-hours.json` | A hora mais cara da luz em cada distribuidora | GerencIA |
