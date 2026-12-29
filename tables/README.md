@@ -2,7 +2,7 @@
 
 O que muda por lei, por lista do governo ou por imposto fica aqui, e não no código dos módulos do [CorrerIA](https://github.com/CorrerIA-Code/CorrerIA).
 
-Cada casa baixa uma cópia por semana (a dos preços das IAs, todo dia) e guarda no próprio sistema. Vale a mais nova. Sem internet, vale a que já está lá.
+Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nova. Sem internet, vale a que já está lá.
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -15,6 +15,8 @@ Cada casa baixa uma cópia por semana (a dos preços das IAs, todo dia) e guarda
 | `airports.json` | A cidade de cada aeroporto com voo comercial | CorrerIA |
 | `home-limits.json` | A partir de quanto o ar da casa e a terra do vaso pedem atenção | CorrerIA |
 | `bank-notices.json` | As palavras dos avisos dos bancos no celular | GerencIA |
+| `allergens.json` | Os alimentos das alergias, da Anvisa, com as palavras de cada um | CronologIA e EconomIA |
+| `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, OdisseIA e o site |
 | `holidays.json` | As datas dos feriados nacionais, para quando a BrasilAPI não responde | CronologIA, GerencIA e ResolvIA |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
