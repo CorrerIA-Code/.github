@@ -14,6 +14,8 @@ Cada casa baixa uma cópia por semana (a dos preços das IAs, todo dia) e guarda
 | `ai-prices.json` | O preço do Claude, do Gemini e do ChatGPT | CorrerIA |
 | `airports.json` | A cidade de cada aeroporto com voo comercial | CorrerIA |
 | `home-limits.json` | A partir de quanto o ar da casa e a terra do vaso pedem atenção | CorrerIA |
+| `bank-notices.json` | As palavras dos avisos dos bancos no celular | GerencIA |
+| `holidays.json` | As datas dos feriados nacionais, para quando a BrasilAPI não responde | CronologIA, GerencIA e ResolvIA |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
 
