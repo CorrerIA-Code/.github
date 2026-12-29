@@ -12,7 +12,9 @@ Cada casa baixa uma cópia por semana (a dos preços das IAs, todo dia) e guarda
 | `investment-tax.json` | O imposto de renda dos investimentos | GerencIA |
 | `income-tax.json` | O limite da educação no imposto de renda, por ano | GerencIA |
 | `ai-prices.json` | O preço do Claude, do Gemini e do ChatGPT | CorrerIA |
+| `airports.json` | A cidade de cada aeroporto com voo comercial | CorrerIA |
+| `home-limits.json` | A partir de quanto o ar da casa e a terra do vaso pedem atenção | CorrerIA |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
 
-O [robô](../robot/README.md) confere as páginas oficiais: os preços das IAs, todo dia, e a Farmácia Popular, toda quarta, ele atualiza sozinho; nas outras, abre um aviso quando algo muda.
+O [robô](../robot/README.md) confere as páginas oficiais: os preços das IAs, todo dia, e a Farmácia Popular e os aeroportos, toda quarta, ele atualiza sozinho; nas outras, abre um aviso quando algo muda.
