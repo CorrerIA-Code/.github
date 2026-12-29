@@ -16,7 +16,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `home-limits.json` | A partir de quanto o ar da casa e a terra do vaso pedem atenção | CorrerIA |
 | `bank-notices.json` | As palavras dos avisos dos bancos no celular | GerencIA |
 | `allergens.json` | Os alimentos das alergias, da Anvisa, com as palavras de cada um | CronologIA e EconomIA |
-| `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, OdisseIA e o site |
+| `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, GerencIA, OdisseIA e o site |
 | `google-limits.json` | O que cada serviço do Google dá de graça | CorrerIA, EconomIA, InventarIA e OdisseIA |
 | `domestic-worker.json` | O dia em que vence a guia do eSocial | CronologIA |
 | `peak-hours.json` | A hora mais cara da luz em cada distribuidora | GerencIA |
@@ -27,6 +27,15 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `amazon-app.json` | O código e as versões do aplicativo da Amazon, para a Alexa e o Kindle | CorrerIA e OdisseIA |
 | `store-codes.json` | Os códigos dos programas das lojas de jogos | OdisseIA |
 | `consumer-law.json` | Os prazos do Código do Consumidor | InventarIA e ResolvIA |
+| `health-plan.json` | O prazo de reembolso do plano de saúde, da ANS | GerencIA |
+| `card-iof.json` | O IOF da compra no exterior, com o dia de cada mudança | GerencIA |
+| `savings-rule.json` | A regra da poupança, para quando falta o número do Banco Central | GerencIA |
+| `age-ratings.json` | As faixas da classificação indicativa | OdisseIA |
+| `streamings.json` | Os streamings do Brasil, para quem não tem a chave do TMDB | OdisseIA |
+| `speech-privacy.json` | Para onde vai o áudio do Falar | Os oito módulos |
+| `suggested-names.json` | Os nomes de milhas, níveis de conta e clubes de loja | EconomIA e GerencIA |
+| `robot-walls.json` | Os sinais de que um site barrou o programa | CorrerIA e EconomIA |
+| `starting-models.json` | O modelo de uma chave nova e o melhor custo-benefício | CorrerIA |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
 
