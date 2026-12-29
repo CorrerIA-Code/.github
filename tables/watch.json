@@ -42,6 +42,24 @@
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
    "fingerprint": "b4f0c770219914462ba99a762768fd6a8918c7f6efd1631a15154d375d8aa53f",
    "since": "2026-12-29"
+  },
+  "domestic-worker": {
+   "title": "eSocial, Manual do Empregador Doméstico: o vencimento da guia e quem é empregado doméstico",
+   "url": "https://www.gov.br/esocial/pt-br/empregador-domestico/manual-do-empregador-domestico",
+   "fingerprint": "051a7cf3c201a95e5544b663b1aefb8625228890afbc2d03d6f57f2aa2f03362",
+   "since": "2026-12-29"
+  },
+  "peak-hours": {
+   "title": "ANEEL: o painel dos postos tarifários das distribuidoras (só abre na tela: aqui, só se ele muda de endereço)",
+   "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/relatorios-e-indicadores/tarifas-e-informacoes-economico-financeiras",
+   "fingerprint": "f1c79a0c179f6e576355b1f25afdbdf82edf32eca90237aa1b325c8a637c7b0e",
+   "since": "2026-12-29"
+  },
+  "allergens": {
+   "title": "Anvisa: o que o rótulo tem de dizer, também os alimentos que causam alergia",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem",
+   "fingerprint": "febcf4a5d32b4f9ff160366de8a1b715bbec76a64019051413d1272a5f56e615",
+   "since": "2026-12-29"
   }
  }
 }
