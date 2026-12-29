@@ -43,6 +43,9 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `stores.json` | As lojas da internet e os clubes com frete grátis | EconomIA |
 | `known-networks.json` | As redes do Claude e da Cloudflare, para o Avisar acesso estranho | CorrerIA |
 | `browser.json` | A versão do Chrome de hoje, para as páginas que recusam navegador velho | CorrerIA, EconomIA e GerencIA |
+| `ai-errors.json` | As palavras com que se reconhece por que uma IA recusou o pedido | Os oito módulos |
+| `service-errors.json` | Os códigos de erro do WhatsApp, da Microsoft e do Google que pedem um passo | CorrerIA |
+| `service-limits.json` | O tamanho que o WhatsApp, o Telegram, a Alexa e o Gemini Notebook aceitam | CorrerIA |
 | `starting-rates.json` | O CDI, a Selic, o IPCA e a TR de partida | GerencIA |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
