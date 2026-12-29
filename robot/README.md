@@ -49,6 +49,14 @@ está lá, com as colunas que o módulo lê e com menos de 10 dias. O site do Te
 **Os sinais de que um site barrou** (`robot-walls.json`): só a Cloudflare escreve os dela numa página, que o robô vigia. Os dos outros uma pessoa confere uma vez por ano. Uma palavra nova
 entra só se nenhuma página comum a tem.
 
+**As fontes abertas que um módulo lê direto** também não são tabela: os avisos do INMET, o IBGE, os combustíveis da ANP, a Tabela FIPE (as duas fontes), o CEP, os livros, os jogos grátis, a foto da
+NASA, a previsão e o registro dos sites. Na quarta, o `robot/open_sources.py` faz o mesmo pedido do módulo, com um exemplo, e confere que a resposta ainda traz o que ele procura. A que muda de
+forma ou some abre uma issue, com quem lê e o começo da resposta. Módulo novo que lê uma fonte sem tabela: ponha uma linha na lista `OPEN`.
+
+**Os nomes do Home Assistant** que os módulos usam (as ações, os pedidos, os endereços) são conferidos na versão que ainda vai sair, o ramo `dev`: um que some ali some nas casas em um ou dois
+meses. A lista é a `HOME_ASSISTANT`, no mesmo arquivo. **A versão da API do Claude, as ferramentas de busca dele, o plano grátis da brapi e as novidades da Pluggy** ficam na vigia
+(`robot/watch.py`), sem tabela: a issue diz qual programa precisa aprender a novidade.
+
 **Os aplicativos do Android** não têm tabela: o número é de cada versão deles. Na quarta, o robô compara o `targetSdk` do repositório CorrerIA com o Android mais novo e com o
 mínimo do Google Play, e abre uma issue com o que conferir, uma por Android.
 

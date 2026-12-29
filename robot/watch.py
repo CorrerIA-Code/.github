@@ -204,6 +204,15 @@ PAGES = [
     # quando um estado vai mudar de endereço, esta lista diz antes, com as datas; a da consulta pela chave se põe em dia sozinha (o receipt_portals.py)
     ("receipt-portals-qr", ("receipt-portals",), "ENCAT: o endereço do QR Code da nota em cada estado", "https://nfce.encat.org/desenvolvedor/qrcode/", read_table),
     ("icms-states", ("medicine-icms",), "Brasil Indicadores: o ICMS geral de cada estado (não é fonte oficial: confira na lei do estado)", "https://brasilindicadores.com.br/icms/", read_states),
+    # sem tabela: quem aprende a novidade é o código
+    ("claude-version", (), "Anthropic: a versão da API do Claude (o `provider_apis.py`, no CorrerIA)", "https://platform.claude.com/docs/en/api/versioning.md", read_matches(r"\b20\d\d-\d\d-\d\d\b")),
+    ("claude-web-search", (), "Anthropic: as versões da busca na internet do Claude (o `provider_apis.py`, no CorrerIA)", "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool.md",
+     read_matches(r"web_search_20\d{6}")),
+    ("claude-tool-search", (), "Anthropic: as versões da busca de ferramentas do Claude (o `direct.py`, no CorrerIA)", "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool.md",
+     read_matches(r"tool_search_tool_bm25_20\d{6}")),
+    ("brapi-plan", (), "brapi: o que o plano grátis dá (o `stock_quotes.py`, no GerencIA)", "https://brapi.dev/pricing", read_phrases(r"Gratuito · R\$ 0 /mês .{10,120}?ativos? por requisição · [^·]{3,60}")),
+    ("pluggy-news", (), "Pluggy: as novidades de cada mês, onde ela avisa o que vai acabar (o `pluggy.py`, no GerencIA)", "https://docs.pluggy.ai/changelog",
+     read_matches(r"v 20\d\d\.\d\d Publicado \d+ de \w+ de 20\d\d")),
 ]
 
 
