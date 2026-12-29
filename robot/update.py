@@ -29,6 +29,7 @@ import popular_pharmacy
 import receipt_portals
 import treasury
 import watch
+import weekly_numbers
 
 BRASILIA = datetime.timezone(datetime.timedelta(hours=-3))
 PHARMACY, AIRPORTS, HOLIDAYS, ANDROID, TREASURY, BANKS, LINKS, FUNDS = "Farmácia Popular", "Aeroportos", "Feriados", "Android", "Tesouro Direto", "Bancos em funcionamento", "Endereços dos módulos", "Fundos da CVM"
@@ -214,6 +215,26 @@ def run_holidays(folder, today, save, download=fetch.download):
     return [{"mark": f"holidays {watch.fingerprint(difference)[:16]}", "title": "Feriados: a BrasilAPI tem uma data diferente",
              "body": f"**Onde:** {holidays.API.format(today[:4])}\n\n{quote(difference)}\n\n**O que fazer:** se é uma lei nova, ponha a data em `tables/holidays.json`, com o ano em `desde`, e o "
                      "dia de hoje em `updated`. Se o erro é da BrasilAPI, feche esta issue."}], [], ""
+
+
+def run_number(table, name, read):
+    """O leitor de uma tabela de número oficial (weekly_numbers.py): (as issues, o que não deu para ler, a frase do commit)."""
+    def run(folder, today, save):
+        try:
+            now = weekly_numbers.newer(load(folder, table), read(today), today)
+        except fetch.WrongPage as e:
+            say(f"{name}: não entrou. {e}")
+            return [{"mark": f"{table} {today[:7]} {watch.fingerprint(str(e))[:16]}", "title": f"{name}: não entendi a resposta",
+                     "body": f"Continua valendo o de antes.\n\n{quote(str(e))}\n\n**O que fazer:** abra o endereço do `robot/weekly_numbers.py`. Se ela mudou de forma, ele precisa aprender a nova."}], [], ""
+        except fetch.FetchError as e:
+            say(f"{name}: não li. {e}")
+            return [], [f"{name}: {e}"], ""
+        said = f"{name}: " + ", ".join(f"{k} {v}" for k, v in (now or load(folder, table))["data"].items())
+        say(said + ("" if now else ", sem mudança"))
+        if now and save:
+            write(os.path.join(folder, f"{table}.json"), json.dumps(now, ensure_ascii=False, indent=1) + "\n")
+        return [], [], said if now else ""
+    return run
 
 
 def run_android(_folder, today, _save, review=android_levels.review):
@@ -414,6 +435,7 @@ def sources(folder):
     for table in app_codes.NAMES:
         pages |= {name: (url, (*pages.get(name, ("", ()))[1], table)) for name, url in app_codes.projects(table).items()}
     pages |= {name: (url or load(folder, tables[0])["source"], tables) for name, tables, _, url, _ in watch.PAGES}
+    pages |= {CHROME: (weekly_numbers.CHROME, ("browser",)), RATES: (weekly_numbers.BANK.format(weekly_numbers.SERIES["cdi"]), ("starting-rates",))}
     return {**pages, PHARMACY: (popular_pharmacy.START, ("popular-pharmacy",)), AIRPORTS: (airports.SOURCE, ("airports",)), HOLIDAYS: (holidays.API.format(datetime.date.today().year), ("holidays",)), ANDROID: (android_levels.VERSIONS, ()),
             TREASURY: (treasury.SITE, ("service-addresses",)), receipt_portals.NAME: (receipt_portals.SOURCE, ("receipt-portals",)), BANKS: (central_bank.SOURCE, ("banks",)), LINKS: (links.HOME, links.TABLES), FUNDS: (cvm_funds.SITE, ("service-addresses",))}
 
@@ -476,7 +498,8 @@ def settle(pending, failed, today, pages):
 
 
 # {o que diz quando não consegue ler: como lê}, uma vez por semana. Os limites do Google, os sites oficiais, os códigos e a vigia têm várias páginas, e cada uma é tentada à parte
-WEEKLY = {PHARMACY: run_popular_pharmacy, AIRPORTS: run_airports, HOLIDAYS: run_holidays, ANDROID: run_android, TREASURY: run_treasury,
+CHROME, RATES = "Versão do Chrome", "Índices de partida"
+WEEKLY = {CHROME: run_number("browser", CHROME, lambda today: {"chrome": weekly_numbers.chrome()}), RATES: run_number("starting-rates", RATES, weekly_numbers.rates), PHARMACY: run_popular_pharmacy, AIRPORTS: run_airports, HOLIDAYS: run_holidays, ANDROID: run_android, TREASURY: run_treasury,
           receipt_portals.NAME: run_receipt_portals, BANKS: run_banks, LINKS: run_links, FUNDS: run_funds}
 
 

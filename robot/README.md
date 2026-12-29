@@ -25,6 +25,8 @@ nenhum desses caminhos não passa no teste do repositório CorrerIA, e o robô t
 | `scam-signs.json` | na quarta, os sites oficiais das marcas e os encurtadores de link do «É golpe?»: o que duas fontes confirmam entra sozinho; o resto vira issue |
 | `amazon-app.json` | na quarta, o código e as versões do aplicativo da Alexa, dos projetos abertos aioamazondevices e ha-kindle-reading: a versão nova entra sozinha |
 | `store-codes.json` | na quarta, os códigos dos programas das lojas de jogos, dos projetos abertos (legendary, heroic-gogdl, nile, Lutris, psn-api, psnawp e outros): entra o que dois projetos dizem igual |
+| `browser.json` | na quarta, a versão estável do Chrome, da lista oficial do Google |
+| `starting-rates.json` | na quarta, o CDI, a Selic, o IPCA e a TR de partida, do Banco Central |
 | `holidays.json` | na quarta, compara com a BrasilAPI os feriados deste ano e dos dois que vêm, e abre uma issue quando uma data não bate |
 | `receipt-portals.json` | na quarta, onde cada estado mostra a nota do consumidor pela chave, da lista do ENCAT: o endereço que mudou entra sozinho, se é do governo do próprio estado; vigia também a lista do QR Code, que diz antes quem vai mudar |
 | `banks.json` | na quarta, vê se cada banco continua nos dados abertos do Banco Central: o que sumiu vira issue |

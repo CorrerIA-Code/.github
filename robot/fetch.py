@@ -12,7 +12,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-HOSTS = {"www.gov.br", "brasilindicadores.com.br", "platform.claude.com", "ai.google.dev", "aistudio.google.com", "developers.openai.com", "models.dev",
+HOSTS = {"www.gov.br", "versionhistory.googleapis.com", "api.bcb.gov.br", "brasilindicadores.com.br", "platform.claude.com", "ai.google.dev", "aistudio.google.com", "developers.openai.com", "models.dev",
          "developers.google.com", "cloud.google.com", "davidmegginson.github.io", "brasilapi.com.br", "www2.camara.leg.br", "nfce.encat.org", "www.wikidata.org", "olinda.bcb.gov.br", "rdap.registro.br",
          "www.tesourotransparente.gov.br", "dados.cvm.gov.br", "developer.android.com", "developers.cloudflare.com", "www.cloudflare.com", "raw.githubusercontent.com"}
 SCHEMES = {"https"}
