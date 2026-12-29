@@ -1,0 +1,2 @@
+Text of the message to be sent, 1-4096 characters
+bots can download files of up to 20MB

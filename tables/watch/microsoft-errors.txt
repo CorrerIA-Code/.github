@@ -1,0 +1,4 @@
+AADSTS7000218 The request body must contain the following parameter: 'client_assertion' or 'client_secret'. 
+AADSTS700016 UnauthorizedClient_DoesNotMatchRequest - The application wasn't found in the directory/tenant. This can happen if the ap
+AADSTS50194 Application '{appId}'({appName}) isn't configured as a multitenant application. Usage of the /common endpoint isn't supp
+AADSTS650059 The application is not configured for use in the tenant. The value AzureADMyOrg set for application property signInAudie

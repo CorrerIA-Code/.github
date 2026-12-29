@@ -1,0 +1,3 @@
+CreateSource 20 requests per minute (RPM) per user
+Maximum inline text_content payload size 1,000,000 bytes (1 MB)
+Maximum uploaded file size ( UploadSource ) 200 MiB (209,715,200 bytes)

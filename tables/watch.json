@@ -102,6 +102,54 @@
    "url": "https://ai.google.dev/gemini-api/terms",
    "fingerprint": "47aeef6cc1026e9901410e1abe9c63ee15251faa79613fa62676e5f5f73c0205",
    "since": "2026-12-29"
+  },
+  "claude-networks": {
+   "title": "Anthropic: os endereços de onde o Claude chama um conector (Outbound IP addresses)",
+   "url": "https://platform.claude.com/docs/en/api/ip-addresses",
+   "fingerprint": "5918ce21c74bc2f16cb0a60c71a1c3b2469714cf006c5c85e329729265343639",
+   "since": "2026-12-29"
+  },
+  "cloudflare-ipv4": {
+   "title": "Cloudflare: as redes dela em IPv4. As casas leem sozinhas; a tabela é a reserva",
+   "url": "https://www.cloudflare.com/ips-v4",
+   "fingerprint": "11bb8dbf774e704fe01c00bc634c91fda1d463ac90b342953bbb52ae1d9def3c",
+   "since": "2026-12-29"
+  },
+  "cloudflare-ipv6": {
+   "title": "Cloudflare: as redes dela em IPv6. As casas leem sozinhas; a tabela é a reserva",
+   "url": "https://www.cloudflare.com/ips-v6",
+   "fingerprint": "77b77414a388f5d7f63a3e8c6222291b26c65836f1a871146f77b6134520c266",
+   "since": "2026-12-29"
+  },
+  "notebook-limits": {
+   "title": "Google: os limites da API do Gemini Notebook",
+   "url": "https://developers.google.com/notebook/docs/rate-limits",
+   "fingerprint": "61090ea1fdda4c28774bda7544d6b86ea1ebb37df97194a78cf852765b6cc9e8",
+   "since": "2026-12-29"
+  },
+  "telegram-limits": {
+   "title": "Telegram: o tamanho de uma mensagem e o do arquivo que um bot baixa",
+   "url": "https://core.telegram.org/bots/api",
+   "fingerprint": "c9fe588730fa280e18bc617d7ef1b4421e5f514a48fb5599657ad148862d0984",
+   "since": "2026-12-29"
+  },
+  "microsoft-errors": {
+   "title": "Microsoft: o que quer dizer cada código do login que o CorrerIA explica",
+   "url": "https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes",
+   "fingerprint": "1ea1038d09a48a277429419828d551fc581f371ea691a465a72d0140efe4d35a",
+   "since": "2026-12-29"
+  },
+  "google-errors": {
+   "title": "Google Drive: os motivos de recusa por limite e por falta de espaço",
+   "url": "https://developers.google.com/workspace/drive/api/guides/handle-errors",
+   "fingerprint": "d45a061d54a55f011c80adc70e9a0e55013465446b73f8cfd49bd65433dc1ed5",
+   "since": "2026-12-29"
+  },
+  "allergens-list": {
+   "title": "Anvisa, perguntas e respostas sobre alergênicos: os alimentos que o rótulo destaca",
+   "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/perguntas-e-respostas-arquivos/rotulagem-de-alergenicos.pdf/@@download/file",
+   "fingerprint": "d39bd675e8924b685d2529e16d5c98969f1465b53cda88bb2dc6083fcd1738a8",
+   "since": "2026-12-29"
   }
  }
 }

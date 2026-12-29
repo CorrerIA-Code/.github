@@ -1,0 +1,10 @@
+activeItemCreationLimitExceeded
+dailyLimitExceeded
+myDriveHierarchyDepthLimitExceeded
+numChildrenInNonRootLimitExceeded
+rateLimitExceeded
+sharingRateLimitExceeded
+storageQuotaExceeded
+teamDriveFileLimitExceeded
+UrlLeaseLimitExceeded
+userRateLimitExceeded

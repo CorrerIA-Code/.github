@@ -1,0 +1,9 @@
+{
+ "mark": "links d95baeb1c6318378",
+ "dead": {
+  "https://pt.aliexpress.com": {
+   "desde": "2026-12-29",
+   "porque": "manda para outro site: www.aliexpress.us"
+  }
+ }
+}
