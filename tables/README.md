@@ -52,6 +52,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `mail-servers.json` | O servidor de cada provedor de e-mail e qual senha ele aceita, para ler as faturas | GerencIA |
 | `parcel-phrases.json` | As frases com que as lojas falam de uma encomenda por e-mail: comprada, a caminho, saiu para entrega, entregue | CorrerIA |
 | `payment-codes.json` | As formas de pagamento e as bandeiras de cartão da nota fiscal | CorrerIA e InventarIA |
+| `product-codes.json` | Os códigos fiscais que dizem se um produto da nota é de pets, limpeza, casa e outros tipos, com o nome oficial de cada um | InventarIA |
 | `push-services.json` | Quem entrega o aviso de cada navegador | O site |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
