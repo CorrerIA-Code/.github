@@ -49,6 +49,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `starting-rates.json` | O CDI, a Selic, o IPCA e a TR de partida | GerencIA |
 | `flyer-sites.json` | Os sites que juntam folhetos de mercado: o endereço, a página de cada loja e as imagens | EconomIA |
 | `mail-servers.json` | O servidor de cada provedor de e-mail e qual senha ele aceita, para ler as faturas | GerencIA |
+| `parcel-phrases.json` | As frases com que as lojas falam de uma encomenda por e-mail: comprada, a caminho, saiu para entrega, entregue | CorrerIA |
 | `payment-codes.json` | As formas de pagamento e as bandeiras de cartão da nota fiscal | CorrerIA e InventarIA |
 | `push-services.json` | Quem entrega o aviso de cada navegador | O site |
 
