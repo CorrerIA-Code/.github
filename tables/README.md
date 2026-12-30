@@ -47,6 +47,9 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `service-errors.json` | Os códigos de erro do WhatsApp, da Microsoft e do Google que pedem um passo | CorrerIA |
 | `service-limits.json` | O tamanho que o WhatsApp, o Telegram, a Alexa e o Gemini Notebook aceitam | CorrerIA |
 | `starting-rates.json` | O CDI, a Selic, o IPCA e a TR de partida | GerencIA |
+| `mail-servers.json` | O servidor de cada provedor de e-mail e qual senha ele aceita, para ler as faturas | GerencIA |
+| `payment-codes.json` | As formas de pagamento e as bandeiras de cartão da nota fiscal | CorrerIA e InventarIA |
+| `push-services.json` | Quem entrega o aviso de cada navegador | O site |
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
 
