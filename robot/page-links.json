@@ -230,9 +230,6 @@
  "https://global.si5.com.br/": [
   "apps/inventaria/web/screens/settings-integrations.js"
  ],
- "https://globoplay.globo.com/": [
-  "apps/odisseia/web/screens/settings-data.js"
- ],
  "https://go.microsoft.com/fwlink/?linkid=2083908": [
   "apps/correria/web/screens/google-outlook.js",
   "docs/topics/correria/site.md"
@@ -343,9 +340,6 @@
   "shared/web/parts/ai-usage.js",
   "shared/lit/usage-panel.js"
  ],
- "https://play.hbomax.com/": [
-  "apps/odisseia/web/screens/settings-data.js"
- ],
  "https://portals.aliexpress.com/": [
   "apps/economia/web/markup/integrations.html"
  ],
@@ -370,9 +364,6 @@
  "https://t.me/BotFather": [
   "docs/topics/correria/telegram.md"
  ],
- "https://tv.apple.com/": [
-  "apps/odisseia/web/screens/settings-data.js"
- ],
  "https://world.openbeautyfacts.org": [
   "docs/topics/economia/list.md",
   "docs/topics/inventaria/invoice.md"
@@ -393,9 +384,6 @@
   "apps/odisseia/web/screens/prices.js",
   "docs/topics/odisseia/credits.md",
   "docs/topics/odisseia/games.md"
- ],
- "https://www.disneyplus.com/": [
-  "apps/odisseia/web/screens/settings-data.js"
  ],
  "https://www.duckdns.org/": [
   "apps/correria/web/core/theme.js"
@@ -471,7 +459,6 @@
   "shared/lit/ai-panels.js"
  ],
  "https://www.netflix.com/settings/viewed": [
-  "apps/odisseia/web/screens/settings-data.js",
   "docs/topics/odisseia/import-watched.md"
  ],
  "https://www.nfe.fazenda.gov.br/": [
@@ -497,7 +484,6 @@
   "apps/odisseia/web/screens/prices.js"
  ],
  "https://www.primevideo.com/settings/watch-history": [
-  "apps/odisseia/web/screens/settings-data.js",
   "docs/topics/odisseia/import-watched.md"
  ],
  "https://www.python.org/downloads/": [
