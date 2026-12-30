@@ -1,0 +1,7 @@
+"id": "correios", "name": "Correios", "required_headers": []
+"id": "aliexpress", "name": "AliExpress", "required_headers": []
+"id": "anjun", "name": "Anjun", "required_headers": []
+"id": "shopee", "name": "Shopee", "required_headers": []
+"id": "jtexpress", "name": "J&T Express", "required_headers": ["X-Tracking-Document"]
+"id": "totalexpress", "name": "Total Express", "required_headers": []
+"id": "jadlog", "name": "Jadlog", "required_headers": []

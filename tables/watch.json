@@ -228,6 +228,72 @@
    "url": "https://developer.apple.com/tutorials/data/documentation/usernotifications/sending-web-push-notifications-in-web-apps-and-browsers.json",
    "fingerprint": "ace5f8e1ffdf7265cbee89f10503c4d952c38a41c5a5a3c94c2b2a24e9586e51",
    "since": "2026-12-29"
+  },
+  "map-servers": {
+   "title": "wiki do OpenStreetMap: os servidores públicos do mapa das lojas (Overpass). Quem usa é o `apps/economia/app/integrations/overpass.py`",
+   "url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+   "fingerprint": "48b0543d1db854f37055583efaa94badba758b86618e75d441fc11f6ead8309d",
+   "since": "2026-12-29"
+  },
+  "map-terms": {
+   "title": "dresel.systems: o que o primeiro servidor do mapa das lojas aceita e o limite dele",
+   "url": "https://ovp.dresel.systems/faq.html",
+   "fingerprint": "82cf6315ecbbc2ffb23b504aa4ac78a138d794604cc54247d543657ac7d1d9f7",
+   "since": "2026-12-29"
+  },
+  "map-terms-spare": {
+   "title": "Private.coffee: as condições do segundo servidor do mapa das lojas",
+   "url": "https://overpass.private.coffee/",
+   "fingerprint": "7ce7af118e8ec553e091272b9ecb09a2b44c567ae920d9d662adfafb4a9b7f1d",
+   "since": "2026-12-29"
+  },
+  "parcel-couriers": {
+   "title": "PacoteVício: as transportadoras do catálogo e o que cada uma pede. As casas leem sozinhas",
+   "url": "https://painel.pacotevicio.dev/docs/couriers",
+   "fingerprint": "d5088bc5eefb8e8db4e8fc1cfbe0834c709e7e17c6d6f704db3b5a8382653395",
+   "since": "2026-12-29"
+  },
+  "parcel-api": {
+   "title": "PacoteVício: a versão da API e a regra do crédito no plano grátis (o `parcel-tracking.js` e o `pacotevicio.py` o mostram)",
+   "url": "https://painel.pacotevicio.dev/docs/getting-started",
+   "fingerprint": "3939deb14353a0127cb7e20ed98f05332b5fb89648639c25300166dda2877392",
+   "since": "2026-12-29"
+  },
+  "parcel-errors": {
+   "title": "PacoteVício: os códigos de erro que o `tracking.py`, no CorrerIA, explica",
+   "url": "https://painel.pacotevicio.dev/docs/errors",
+   "fingerprint": "eab250622a7b9a288409793bd2722a8e6178c25d542f6ce42ec8b0e0ca3d7704",
+   "since": "2026-12-29"
+  },
+  "parcel-plans": {
+   "title": "PacoteVício: o preço e as consultas de cada plano. O manual não diz número nenhum; confira se ainda há um plano grátis",
+   "url": "https://pacotevicio.dev/llms.txt",
+   "fingerprint": "6b6bfabd690fa049efad831c95e4b04adfb8c55aaf330ec4118c56ef7f38dd53",
+   "since": "2026-12-29"
+  },
+  "open-facts-api": {
+   "title": "Open Food Facts: as versões da API, a que está valendo, e as leituras por minuto",
+   "url": "https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/main/docs/api/index.md",
+   "fingerprint": "009452ab8c80c58a435a7560deda4717f855e12455ff93061dba5e11bf64977a",
+   "since": "2026-12-29"
+  },
+  "open-facts-changes": {
+   "title": "Open Food Facts: o que mudou em cada versão da API",
+   "url": "https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/main/docs/api/ref-api-and-product-schema-change-log.md",
+   "fingerprint": "8487ca72416f05c9e9d6e83d01c73725ba5237073780d8bf9449e4b38d754c11",
+   "since": "2026-12-29"
+  },
+  "si5-api": {
+   "title": "SI5 Global: a versão da API e o que o plano grátis dá (o InventarIA lê o limite da resposta)",
+   "url": "https://global.si5.com.br/openapi.json",
+   "fingerprint": "3deb343f56ca136098a90bda7f951d552de46a73955ff8aba2dca663e4ddbc75",
+   "since": "2026-12-29"
+  },
+  "cmed-fields": {
+   "title": "Anvisa: as colunas da planilha de preços que o EconomIA lê pelo nome. Quem lê é o `apps/economia/app/integrations/cmed.py`",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos",
+   "fingerprint": "7d047c880ff6ace9735d5aa55cccd0d2d37ca2adb17a6bece9d3e26566dac172",
+   "since": "2026-12-29"
   }
  }
 }

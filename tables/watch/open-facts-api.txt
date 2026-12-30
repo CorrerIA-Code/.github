@@ -1,0 +1,4 @@
+| **v3** (latest: **v3.6**) | ✅ **Current** — recommended for all new integrations |
+| **v2** | ⚠️ **Deprecated** — still supported for backward compatibility |
+| v1 / v0 | Legacy — not recommended |
+15 req/min/IP address for all read product queries

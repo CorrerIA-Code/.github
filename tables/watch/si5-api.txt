@@ -1,0 +1,2 @@
+"title": "SI5 Global API", "version": "1.0.0"
+Free plan: 30 lookups per day with a free token (sign in with Google at https://global.

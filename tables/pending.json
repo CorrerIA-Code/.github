@@ -8,16 +8,13 @@
  "Pagamento da nota fiscal": {
   "since": "2026-12-29"
  },
+ "Códigos fiscais dos produtos": {
+  "since": "2026-12-29"
+ },
  "Tabela FIPE": {
   "since": "2026-12-29"
  },
  "Estabelecimentos de saúde": {
-  "since": "2026-12-29"
- },
- "E-mail do UOL": {
-  "since": "2026-12-29"
- },
- "E-mail do BOL": {
   "since": "2026-12-29"
  },
  "receipt-portals-qr": {
