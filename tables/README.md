@@ -20,7 +20,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `bank-notices.json` | As palavras dos avisos dos bancos no celular | GerencIA |
 | `allergens.json` | Os alimentos das alergias, da Anvisa, com as palavras de cada um | CronologIA e EconomIA |
 | `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, EconomIA, GerencIA, InventarIA, OdisseIA e o site |
-| `google-limits.json` | O que o Google, o TomTom e a OMDb dão de graça | CorrerIA, EconomIA, InventarIA e OdisseIA |
+| `google-limits.json` | O que o Google, o TomTom e a OMDb dão de graça, e quantos lugares, paradas e lojas cabem num pedido | CorrerIA, EconomIA, InventarIA e OdisseIA |
 | `openrouter-limits.json` | Os limites grátis do OpenRouter e o nome do modelo automático | CorrerIA |
 | `disaster-names.json` | Os nomes dos desastres dos alertas da Defesa Civil, em português | CronologIA |
 | `domestic-worker.json` | O dia em que vence a guia do eSocial | CronologIA |
@@ -48,8 +48,11 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `known-networks.json` | As redes do Claude e da Cloudflare, para o Avisar acesso estranho | CorrerIA |
 | `browser.json` | A versão do Chrome de hoje, para as páginas que recusam navegador velho | CorrerIA, EconomIA e GerencIA |
 | `ai-errors.json` | As palavras com que se reconhece por que uma IA recusou o pedido | Os oito módulos |
-| `service-errors.json` | Os códigos de erro do WhatsApp, da Microsoft e do Google que pedem um passo | CorrerIA |
-| `service-limits.json` | O tamanho que o WhatsApp, o Telegram, a Alexa e o Gemini Notebook aceitam | CorrerIA |
+| `service-errors.json` | Os códigos de erro do WhatsApp, da Microsoft, do Google, da Shopee e do AliExpress que pedem um passo | CorrerIA e EconomIA |
+| `service-limits.json` | O tamanho que o WhatsApp, o Telegram, a Alexa, o Gemini Notebook, o ChatGPT, o Gemini, o Brave, o Xbox e um sensor do Home Assistant aceitam | CorrerIA, EconomIA, InventarIA, MemorIA e OdisseIA |
+| `giveaway-stores.json` | As lojas que podem ser escolhidas nos Jogos grátis | OdisseIA |
+| `windows-zones.json` | O nome que o Windows e o Outlook dão a cada fuso, lido do Unicode CLDR | Site |
+| `weather-codes.json` | O tempo de cada código do WeatherAPI.com, lido da lista deles | Site |
 | `starting-rates.json` | O CDI, a Selic, o IPCA e a TR de partida | GerencIA |
 | `flyer-sites.json` | Os sites que juntam folhetos de mercado: o endereço, a página de cada loja e as imagens | EconomIA |
 | `mail-servers.json` | O servidor de cada provedor de e-mail e qual senha ele aceita, para ler as faturas | GerencIA |
