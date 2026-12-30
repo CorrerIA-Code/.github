@@ -1,0 +1,548 @@
+{
+ "https://account.battle.net": [
+  "apps/odisseia/web/screens/prices.js"
+ ],
+ "https://affiliate.shopee.com.br/": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://airlabs.co/": [
+  "apps/cronologia/frontend/src/screens/family/away.js"
+ ],
+ "https://aistudio.google.com/": [
+  "shared/web/parts/ai-usage.js",
+  "shared/lit/usage-panel.js"
+ ],
+ "https://aistudio.google.com/apikey": [
+  "apps/correria/web/components/ai-card.js",
+  "docs/topics/correria/ai-keys.md"
+ ],
+ "https://aistudio.google.com/billing": [
+  "apps/correria/web/components/ai-card.js"
+ ],
+ "https://antigravity.google/docs/cli/overview/": [
+  "apps/correria/web/screens/program.js"
+ ],
+ "https://api-dashboard.search.brave.com/": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://app.tavily.com/": [
+  "apps/correria/web/screens/settings-services.js",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://atmosphere.copernicus.eu/": [
+  "apps/correria/web/screens/settings-services.js",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://avisos.inmet.gov.br": [
+  "apps/cronologia/frontend/src/screens/calendar/weather-ui.js",
+  "docs/topics/cronologia/calendar-alerts.md"
+ ],
+ "https://azure.microsoft.com/pricing/purchase-options/azure-account": [
+  "apps/correria/web/screens/google-outlook.js",
+  "docs/topics/correria/site.md"
+ ],
+ "https://books.google.com": [
+  "apps/odisseia/web/screens/add-title.js",
+  "docs/topics/odisseia/books.md",
+  "docs/topics/odisseia/credits.md"
+ ],
+ "https://brapi.dev": [
+  "apps/gerencia/web/screens/quotes-and-passwords.js",
+  "docs/topics/gerencia/investments.md"
+ ],
+ "https://brasilapi.com.br": [
+  "apps/odisseia/web/screens/add-title.js",
+  "docs/topics/odisseia/books.md",
+  "docs/topics/odisseia/credits.md"
+ ],
+ "https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fdevelopers.facebook.com%2Fapps%2F": [
+  "apps/correria/web/core/theme.js"
+ ],
+ "https://code.claude.com/docs/pt/setup": [
+  "apps/correria/web/screens/program.js"
+ ],
+ "https://companion.home-assistant.io/docs/core/sensors/": [
+  "docs/topics/cronologia/health.md"
+ ],
+ "https://console.cloud.google.com/": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://console.cloud.google.com/apis/api/books.googleapis.com/quotas": [
+  "apps/odisseia/web/screens/settings-integrations.js",
+  "docs/topics/odisseia/books.md"
+ ],
+ "https://console.cloud.google.com/apis/credentials": [
+  "apps/correria/web/screens/settings-screen.js",
+  "apps/correria/web/screens/settings-services.js",
+  "apps/correria/web/screens/youtube.js",
+  "docs/topics/correria/fullscreen.md",
+  "docs/topics/correria/google.md",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://console.cloud.google.com/apis/library/books.googleapis.com": [
+  "apps/odisseia/web/screens/settings-integrations.js",
+  "docs/topics/odisseia/books.md"
+ ],
+ "https://console.cloud.google.com/apis/library/safebrowsing.googleapis.com": [
+  "apps/correria/web/screens/settings-services.js",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://console.cloud.google.com/apis/library/vision.googleapis.com": [
+  "apps/inventaria/web/screens/settings-integrations.js"
+ ],
+ "https://console.cloud.google.com/apis/library/youtube.googleapis.com": [
+  "apps/correria/web/screens/youtube.js",
+  "docs/topics/correria/fullscreen.md"
+ ],
+ "https://console.cloud.google.com/auth/audience": [
+  "apps/correria/web/screens/google-outlook.js",
+  "apps/correria/web/screens/settings-screen.js",
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/auth/overview/personal": [
+  "apps/correria/web/screens/settings-screen.js",
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/flows/enableapi?apiid=calendar-json.googleapis.com": [
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/flows/enableapi?apiid=drive.googleapis.com": [
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/flows/enableapi?apiid=gmail.googleapis.com": [
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/flows/enableapi?apiid=notebook.googleapis.com": [
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/flows/enableapi?apiid=sheets.googleapis.com": [
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/flows/enableapi?apiid=tasks.googleapis.com": [
+  "docs/topics/correria/google.md"
+ ],
+ "https://console.cloud.google.com/iam-admin/quotas": [
+  "docs/topics/correria/fullscreen.md",
+  "docs/topics/economia/sources.md"
+ ],
+ "https://console.cloud.google.com/projectcreate": [
+  "apps/correria/web/screens/settings-services.js",
+  "apps/correria/web/screens/youtube.js",
+  "docs/topics/correria/fullscreen.md",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://core.telegram.org/bots/faq": [
+  "docs/topics/correria/telegram.md"
+ ],
+ "https://correria-code.github.io/CorrerIA/": [
+  "docs/topics/correria/start.md",
+  "docs/topics/cronologia/start.md",
+  "docs/topics/economia/start.md",
+  "docs/topics/gerencia/start.md",
+  "docs/topics/inventaria/start.md",
+  "docs/topics/memoria/start.md",
+  "docs/topics/odisseia/start.md",
+  "docs/topics/resolvia/start.md"
+ ],
+ "https://crawl4ai.com/signin": [
+  "apps/correria/web/screens/page-reader.js",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://creativecommons.org/licenses/by-nc/4.0/": [
+  "docs/topics/odisseia/credits.md"
+ ],
+ "https://creativecommons.org/licenses/by-sa/3.0/": [
+  "docs/topics/inventaria/invoice.md"
+ ],
+ "https://creativecommons.org/licenses/by/4.0/": [
+  "docs/topics/correria/outside-services.md",
+  "docs/topics/correria/site.md"
+ ],
+ "https://dados.cvm.gov.br/dataset/fi-doc-inf_diario": [
+  "apps/gerencia/web/screens/fund-quotas.js",
+  "docs/topics/gerencia/investments.md"
+ ],
+ "https://dash.cloudflare.com/": [
+  "apps/correria/web/core/theme.js"
+ ],
+ "https://deividfortuna.github.io/fipe/": [
+  "docs/topics/inventaria/goods.md"
+ ],
+ "https://dev.twitch.tv/console": [
+  "apps/odisseia/web/screens/home.js",
+  "docs/topics/odisseia/start.md"
+ ],
+ "https://dev.twitch.tv/console/apps/create": [
+  "apps/odisseia/web/screens/settings-integrations.js"
+ ],
+ "https://developer.spotify.com/dashboard": [
+  "apps/correria/web/screens/spotify-settings.js",
+  "docs/topics/correria/fullscreen.md"
+ ],
+ "https://developer.tomtom.com/": [
+  "apps/economia/web/markup/integrations.html",
+  "docs/topics/economia/sources.md"
+ ],
+ "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing": [
+  "docs/topics/correria/whatsapp.md"
+ ],
+ "https://developers.facebook.com/tools/explorer": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://developers.google.com/maps/billing-and-pricing/pricing": [
+  "apps/economia/web/screens/tables.js"
+ ],
+ "https://developers.mercadolivre.com.br/devcenter": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://developers.movieofthenight.com": [
+  "apps/odisseia/web/screens/settings-integrations.js",
+  "docs/topics/odisseia/streaming.md"
+ ],
+ "https://docs.cloud.google.com/vision/quotas": [
+  "docs/topics/inventaria/ai-research.md"
+ ],
+ "https://docs.crawl4ai.com/core/self-hosting/": [
+  "apps/correria/web/screens/page-reader.js",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://docs.lubelogger.com/Records/Reminders": [
+  "docs/topics/cronologia/car-and-cleaner.md"
+ ],
+ "https://docs.tomtom.com/pricing": [
+  "apps/economia/web/screens/tables.js"
+ ],
+ "https://github.com/CorrerIA-Code": [
+  "shared/web/parts/about.js",
+  "shared/lit/about.js"
+ ],
+ "https://github.com/CorrerIA-Code/CorrerIA/blob/main/extras/mcp-brasil/DOCS.md": [
+  "docs/topics/correria/mcp.md"
+ ],
+ "https://github.com/caret-collective/watch-history-exporter-for-amazon-prime-video": [
+  "docs/topics/odisseia/import-watched.md"
+ ],
+ "https://github.com/eyalgal/album_slideshow": [
+  "docs/topics/correria/fullscreen.md"
+ ],
+ "https://github.com/m1k1o/neko": [
+  "docs/topics/correria/fullscreen.md"
+ ],
+ "https://github.com/unclecode/crawl4ai": [
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://global.si5.com.br/": [
+  "apps/inventaria/web/screens/settings-integrations.js"
+ ],
+ "https://globoplay.globo.com/": [
+  "apps/odisseia/web/screens/settings-data.js"
+ ],
+ "https://go.microsoft.com/fwlink/?linkid=2083908": [
+  "apps/correria/web/screens/google-outlook.js",
+  "docs/topics/correria/site.md"
+ ],
+ "https://isthereanydeal.com": [
+  "apps/odisseia/web/screens/prices.js",
+  "docs/topics/odisseia/credits.md"
+ ],
+ "https://isthereanydeal.com/apps/my/": [
+  "apps/odisseia/web/screens/prices.js",
+  "docs/topics/odisseia/games.md"
+ ],
+ "https://learn.chatgpt.com/docs/codex/cli": [
+  "apps/correria/web/screens/program.js"
+ ],
+ "https://meu.pluggy.ai": [
+  "apps/gerencia/web/screens/bill-emails.js",
+  "docs/topics/gerencia/ai-reading.md"
+ ],
+ "https://models.dev/": [
+  "docs/topics/correria/ai-keys.md"
+ ],
+ "https://notebook.google.com": [
+  "apps/correria/web/screens/settings-screen.js",
+  "docs/topics/correria/google.md"
+ ],
+ "https://open-meteo.com/": [
+  "docs/topics/correria/site.md"
+ ],
+ "https://open-meteo.com/en/docs/air-quality-api": [
+  "apps/correria/web/screens/settings-services.js",
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://open.spotify.com/": [
+  "apps/correria/web/screens/spotify-card.js"
+ ],
+ "https://opendatacommons.org/licenses/odbl/1-0/": [
+  "docs/topics/economia/list.md",
+  "docs/topics/inventaria/invoice.md"
+ ],
+ "https://openlibrary.org": [
+  "apps/odisseia/web/screens/add-title.js",
+  "docs/topics/odisseia/books.md",
+  "docs/topics/odisseia/credits.md"
+ ],
+ "https://openrouter.ai/": [
+  "apps/correria/web/components/ai-card.js",
+  "docs/topics/correria/openrouter.md"
+ ],
+ "https://openrouter.ai/activity": [
+  "shared/web/parts/ai-usage.js"
+ ],
+ "https://openrouter.ai/credits": [
+  "shared/web/parts/ai-usage.js"
+ ],
+ "https://openrouter.ai/keys": [
+  "apps/correria/web/components/ai-card.js",
+  "docs/topics/correria/openrouter.md"
+ ],
+ "https://openrouter.ai/settings/privacy": [
+  "docs/topics/correria/openrouter.md"
+ ],
+ "https://openservice.aliexpress.com/": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://openweathermap.org/": [
+  "docs/topics/correria/site.md"
+ ],
+ "https://ourairports.com/data/": [
+  "docs/topics/correria/ai-keys.md"
+ ],
+ "https://pacotevicio.dev": [
+  "apps/correria/web/screens/parcel-tracking.js",
+  "docs/topics/correria/parcels.md"
+ ],
+ "https://platform.claude.com/": [
+  "apps/correria/web/components/ai-card.js"
+ ],
+ "https://platform.claude.com/docs/en/api/ip-addresses": [
+  "docs/topics/correria/mcp.md"
+ ],
+ "https://platform.claude.com/settings/billing": [
+  "apps/correria/web/components/ai-card.js",
+  "shared/web/parts/ai-usage.js",
+  "shared/lit/usage-panel.js"
+ ],
+ "https://platform.claude.com/settings/keys": [
+  "apps/correria/web/components/ai-card.js",
+  "docs/topics/correria/ai-keys.md"
+ ],
+ "https://platform.claude.com/usage": [
+  "shared/web/parts/ai-usage.js",
+  "shared/lit/usage-panel.js"
+ ],
+ "https://platform.openai.com/": [
+  "apps/correria/web/components/ai-card.js"
+ ],
+ "https://platform.openai.com/settings/organization/api-keys": [
+  "apps/correria/web/components/ai-card.js",
+  "docs/topics/correria/ai-keys.md"
+ ],
+ "https://platform.openai.com/settings/organization/billing": [
+  "apps/correria/web/components/ai-card.js",
+  "apps/correria/web/components/ai-usage.js"
+ ],
+ "https://platform.openai.com/usage": [
+  "apps/correria/web/components/ai-usage.js",
+  "shared/web/parts/ai-usage.js",
+  "shared/lit/usage-panel.js"
+ ],
+ "https://play.hbomax.com/": [
+  "apps/odisseia/web/screens/settings-data.js"
+ ],
+ "https://portals.aliexpress.com/": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://registro.br/": [
+  "apps/economia/web/markup/more-and-stores.html"
+ ],
+ "https://registro.br/tecnologia/ferramentas/whois/": [
+  "docs/topics/correria/ai-keys.md"
+ ],
+ "https://science.nasa.gov/apod/": [
+  "docs/topics/correria/fullscreen.md"
+ ],
+ "https://serpapi.com/users/sign_up?plan=free": [
+  "apps/inventaria/web/screens/settings-integrations.js",
+  "apps/economia/web/markup/integrations.html",
+  "docs/topics/economia/sources.md"
+ ],
+ "https://steamcommunity.com/dev/apikey": [
+  "apps/odisseia/web/screens/prices.js",
+  "docs/topics/odisseia/games.md"
+ ],
+ "https://t.me/BotFather": [
+  "docs/topics/correria/telegram.md"
+ ],
+ "https://tv.apple.com/": [
+  "apps/odisseia/web/screens/settings-data.js"
+ ],
+ "https://world.openbeautyfacts.org": [
+  "docs/topics/economia/list.md",
+  "docs/topics/inventaria/invoice.md"
+ ],
+ "https://world.openfoodfacts.org": [
+  "docs/topics/economia/list.md",
+  "docs/topics/inventaria/invoice.md"
+ ],
+ "https://world.openpetfoodfacts.org": [
+  "docs/topics/economia/list.md",
+  "docs/topics/inventaria/invoice.md"
+ ],
+ "https://world.openproductsfacts.org": [
+  "docs/topics/economia/list.md",
+  "docs/topics/inventaria/invoice.md"
+ ],
+ "https://www.cheapshark.com": [
+  "apps/odisseia/web/screens/prices.js",
+  "docs/topics/odisseia/credits.md",
+  "docs/topics/odisseia/games.md"
+ ],
+ "https://www.disneyplus.com/": [
+  "apps/odisseia/web/screens/settings-data.js"
+ ],
+ "https://www.duckdns.org/": [
+  "apps/correria/web/core/theme.js"
+ ],
+ "https://www.football-data.org/client/register": [
+  "apps/cronologia/frontend/src/screens/settings/football.js",
+  "docs/topics/cronologia/calendar.md"
+ ],
+ "https://www.football-data.org/coverage": [
+  "docs/topics/cronologia/calendar.md"
+ ],
+ "https://www.gamerpower.com": [
+  "apps/odisseia/web/screens/free-games.js",
+  "docs/topics/odisseia/games.md"
+ ],
+ "https://www.google.com": [
+  "apps/economia/web/markup/integrations.html"
+ ],
+ "https://www.google.com/maps/dir/?api=1&travelmode=driving": [
+  "apps/economia/web/screens/route.js"
+ ],
+ "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis": [
+  "apps/economia/web/screens/fuel.js"
+ ],
+ "https://www.gov.br/ans/pt-br/assuntos/consumidor/reembolso": [
+  "docs/topics/gerencia/cashflow.md"
+ ],
+ "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos": [
+  "apps/economia/web/screens/tables.js",
+  "docs/topics/economia/prices.md"
+ ],
+ "https://www.gov.br/anvisa/pt-br/assuntos/paf/cruzeiros/dicas-de-saude": [
+  "docs/topics/cronologia/medicines.md"
+ ],
+ "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/perguntas-e-respostas-arquivos/rotulagem-de-alergenicos.pdf": [
+  "apps/economia/web/screens/tables.js"
+ ],
+ "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil": [
+  "docs/topics/cronologia/calendar-alerts.md"
+ ],
+ "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-validade-do-passaporte": [
+  "docs/topics/cronologia/health.md"
+ ],
+ "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/pagamentos-ou-doacoes/despesas-dedutiveis": [
+  "docs/topics/gerencia/cashflow.md"
+ ],
+ "https://www.gov.br/saude/pt-br/composicao/sectics/farmacia-popular": [
+  "apps/economia/web/screens/tables.js"
+ ],
+ "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf": [
+  "docs/topics/cronologia/health.md"
+ ],
+ "https://www.home-assistant.io/integrations/alexa_devices/": [
+  "apps/correria/web/screens/settings-house.js",
+  "apps/economia/web/markup/integrations.html",
+  "docs/topics/correria/voice.md"
+ ],
+ "https://www.home-assistant.io/integrations/tts/": [
+  "apps/correria/web/screens/settings-house.js",
+  "docs/topics/correria/voice.md"
+ ],
+ "https://www.igdb.com/": [
+  "docs/topics/odisseia/credits.md",
+  "docs/topics/odisseia/start.md"
+ ],
+ "https://www.justwatch.com/br": [
+  "apps/odisseia/web/screens/settings-integrations.js",
+  "docs/topics/odisseia/credits.md"
+ ],
+ "https://www.movieofthenight.com": [
+  "docs/topics/odisseia/credits.md",
+  "docs/topics/odisseia/streaming.md"
+ ],
+ "https://www.nabucasa.com/": [
+  "apps/correria/web/components/ai-card.js",
+  "apps/gerencia/web/components/ai-card.js",
+  "apps/inventaria/web/components/voice.js",
+  "apps/economia/web/markup/integrations.html",
+  "apps/odisseia/web/components/ai-card.js",
+  "shared/lit/ai-panels.js"
+ ],
+ "https://www.netflix.com/settings/viewed": [
+  "apps/odisseia/web/screens/settings-data.js",
+  "docs/topics/odisseia/import-watched.md"
+ ],
+ "https://www.nfe.fazenda.gov.br/": [
+  "docs/topics/correria/ai-keys.md"
+ ],
+ "https://www.omdbapi.com/": [
+  "apps/odisseia/web/screens/title-ratings.js",
+  "docs/topics/odisseia/credits.md",
+  "docs/topics/odisseia/title.md"
+ ],
+ "https://www.omdbapi.com/apikey.aspx": [
+  "apps/odisseia/web/screens/settings-integrations.js",
+  "docs/topics/odisseia/title.md"
+ ],
+ "https://www.openstreetmap.org/": [
+  "apps/economia/web/markup/integrations.html",
+  "apps/economia/web/markup/more-and-stores.html"
+ ],
+ "https://www.patreon.com/join/omdb": [
+  "apps/odisseia/web/screens/settings-integrations.js"
+ ],
+ "https://www.playstation.com/pt-br/": [
+  "apps/odisseia/web/screens/prices.js"
+ ],
+ "https://www.primevideo.com/settings/watch-history": [
+  "apps/odisseia/web/screens/settings-data.js",
+  "docs/topics/odisseia/import-watched.md"
+ ],
+ "https://www.python.org/downloads/": [
+  "apps/correria/web/screens/program.js",
+  "docs/topics/correria/programming.md"
+ ],
+ "https://www.radio-browser.info": [
+  "docs/topics/correria/radio.md"
+ ],
+ "https://www.spotify.com/account/apps/": [
+  "docs/topics/correria/fullscreen.md"
+ ],
+ "https://www.tavily.com/": [
+  "docs/topics/correria/outside-services.md"
+ ],
+ "https://www.tesourodireto.com.br/": [
+  "apps/gerencia/web/screens/opportunities.js"
+ ],
+ "https://www.themoviedb.org/": [
+  "docs/topics/odisseia/start.md"
+ ],
+ "https://www.themoviedb.org/settings/api": [
+  "apps/odisseia/web/screens/home.js",
+  "apps/odisseia/web/screens/settings-integrations.js",
+  "docs/topics/odisseia/start.md"
+ ],
+ "https://www.themoviedb.org/signup": [
+  "apps/odisseia/web/screens/settings-integrations.js",
+  "docs/topics/odisseia/start.md"
+ ],
+ "https://www.weatherapi.com/": [
+  "docs/topics/correria/site.md"
+ ],
+ "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8177-1-marco-1991-365113-normaatualizada-pl.html": [
+  "docs/topics/gerencia/investments.md"
+ ]
+}
