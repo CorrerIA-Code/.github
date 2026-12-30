@@ -47,6 +47,8 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `stores.json` | As lojas da internet, os clubes com frete grátis, os endereços que não são loja, os atacadistas, as bandeiras de posto e os laboratórios com dois nomes | EconomIA |
 | `phone-codes.json` | O código de telefone de cada país e os DDDs do Brasil, do libphonenumber, do Google | MemorIA, ResolvIA e o site |
 | `video-sites.json` | Os sites de vídeo e as redes sociais, onde a receita não vem escrita | MemorIA |
+| `weather-regions.json` | As regiões que o INMET escreve nos avisos de tempestade, por estado | CronologIA |
+| `calendar-services.json` | Os calendários do Home Assistant e os serviços de chamada de vídeo que o CronologIA reconhece | CronologIA |
 | `known-networks.json` | As redes do Claude e da Cloudflare, para o Avisar acesso estranho | CorrerIA |
 | `browser.json` | A versão do Chrome de hoje, para as páginas que recusam navegador velho | CorrerIA, EconomIA e GerencIA |
 | `ai-errors.json` | As palavras com que se reconhece por que uma IA recusou o pedido | Os oito módulos |
