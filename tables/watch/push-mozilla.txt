@@ -1,0 +1,2 @@
+https://updates.push.services.mozilla.com
+https://push.services.mozilla.com

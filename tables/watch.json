@@ -198,6 +198,36 @@
    "url": "https://serpapi.com/mercado-libre-search-api",
    "fingerprint": "c4b685b7d0763b8f62611018f013ec19080d9bdff15cf27f58212615c8b00bf8",
    "since": "2026-12-29"
+  },
+  "push-chrome": {
+   "title": "Chromium: o servidor dos avisos do Chrome e do Edge no Android",
+   "url": "https://raw.githubusercontent.com/chromium/chromium/main/components/push_messaging/push_messaging_constants.cc",
+   "fingerprint": "5fa75347173b29162e936f09090c9d4aa99e559ed514e6f29fa83f1c5a870c43",
+   "since": "2026-12-29"
+  },
+  "push-firefox": {
+   "title": "Firefox: o serviço de avisos que ele usa",
+   "url": "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/modules/libpref/init/all.js",
+   "fingerprint": "2ad909a2cbc1d1854f297ff73c30af4df96f8f2a9f47373e4cbd845b4b2e9ea9",
+   "since": "2026-12-29"
+  },
+  "push-mozilla": {
+   "title": "Mozilla: o endereço dos avisos na documentação do serviço dela",
+   "url": "https://raw.githubusercontent.com/mozilla-services/autopush-rs/master/docs/src/http.md",
+   "fingerprint": "2890b7cbd82d73036f883d6b5e338e55c872e0cc2736d9d8f79e61a2de1904be",
+   "since": "2026-12-29"
+  },
+  "push-windows": {
+   "title": "Microsoft: os servidores de avisos do Windows (o Edge no computador)",
+   "url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config",
+   "fingerprint": "3c58dcdf90c985248507ff2a517b9ed404346551833e8d818bb46d98a45c8354",
+   "since": "2026-12-29"
+  },
+  "push-safari": {
+   "title": "Apple: os servidores de avisos do Safari",
+   "url": "https://developer.apple.com/tutorials/data/documentation/usernotifications/sending-web-push-notifications-in-web-apps-and-browsers.json",
+   "fingerprint": "ace5f8e1ffdf7265cbee89f10503c4d952c38a41c5a5a3c94c2b2a24e9586e51",
+   "since": "2026-12-29"
   }
  }
 }
