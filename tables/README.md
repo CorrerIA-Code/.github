@@ -14,6 +14,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `ai-prices.json` | O preço do Claude, do Gemini e do ChatGPT | CorrerIA |
 | `airports.json` | A cidade de cada aeroporto com voo comercial | CorrerIA |
 | `home-limits.json` | A partir de quanto o ar da casa e a terra do vaso pedem atenção | CorrerIA |
+| `appliance-states.json` | O que cada palavra do estado de uma lavadora, secadora, lava-louças ou forno quer dizer: trabalhando, terminou, parado | CronologIA |
 | `bank-notices.json` | As palavras dos avisos dos bancos no celular | GerencIA |
 | `allergens.json` | Os alimentos das alergias, da Anvisa, com as palavras de cada um | CronologIA e EconomIA |
 | `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, EconomIA, GerencIA, InventarIA, OdisseIA e o site |
