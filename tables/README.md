@@ -20,6 +20,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `service-addresses.json` | O endereço dos serviços que a pessoa não escolhe | CorrerIA, EconomIA, GerencIA, InventarIA, OdisseIA e o site |
 | `google-limits.json` | O que o Google, o TomTom e a OMDb dão de graça | CorrerIA, EconomIA, InventarIA e OdisseIA |
 | `openrouter-limits.json` | Os limites grátis do OpenRouter e o nome do modelo automático | CorrerIA |
+| `disaster-names.json` | Os nomes dos desastres dos alertas da Defesa Civil, em português | CronologIA |
 | `domestic-worker.json` | O dia em que vence a guia do eSocial | CronologIA |
 | `peak-hours.json` | A hora mais cara da luz em cada distribuidora | GerencIA |
 | `holidays.json` | As datas dos feriados nacionais, para quando a BrasilAPI não responde | CronologIA, GerencIA e ResolvIA |
