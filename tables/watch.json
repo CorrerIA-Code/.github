@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "pages": {
   "vaccines-instruction": {
    "title": "Instrução Normativa do Calendário Nacional de Vacinação",
@@ -294,6 +294,36 @@
    "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos",
    "fingerprint": "7d047c880ff6ace9735d5aa55cccd0d2d37ca2adb17a6bece9d3e26566dac172",
    "since": "2026-12-29"
+  },
+  "tavily-sites": {
+   "title": "Tavily: quantos sites cabem numa pesquisa (`tavily.sites`). Quem divide é o `apps/correria/app/ai/web_research.py`",
+   "url": "https://docs.tavily.com/documentation/api-reference/endpoint/search.md",
+   "fingerprint": "f720bc9a85f3cbc365e9c890e1e0f14b9951836da03067357e8a6baba31801ab",
+   "since": "2026-12-30"
+  },
+  "openai-sites": {
+   "title": "OpenAI: quantos sites cabem no filtro da pesquisa (`chatgpt.sites`). Quem divide é o `apps/correria/app/ai/web_research.py`",
+   "url": "https://developers.openai.com/api/docs/guides/tools-web-search.md",
+   "fingerprint": "f5c1336e308dd3c3b08b6e28986d56711c2852f1cee90bab5f94ac04bbf3f0a3",
+   "since": "2026-12-30"
+  },
+  "calendar-errors": {
+   "title": "Google Agenda: os motivos de recusa por limite (`google.limite`)",
+   "url": "https://developers.google.com/workspace/calendar/api/guides/errors?hl=en",
+   "fingerprint": "7fc57d7a0702568471a06326ada3ff46dfc7c6eb4d64aaef1cf84000784e433e",
+   "since": "2026-12-30"
+  },
+  "safe-browsing-credit": {
+   "title": "Google: a página do crédito que as regras do Safe Browsing pedem (`safe_browsing_advisory`)",
+   "url": "https://developers.google.com/safe-browsing/reference/Appropriate.Usage?hl=en",
+   "fingerprint": "a730772197c4e10940897c294ce7a738ee762e14c40a4a1c3fc6b6fd51c82990",
+   "since": "2026-12-30"
+  },
+  "peak-length": {
+   "title": "ANEEL: quantas horas seguidas dura a hora mais cara (`horas_da_ponta`)",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/tarifas/entenda-a-tarifa/postos-tarifarios",
+   "fingerprint": "693e752014d2f89aebae2e51fd828c24d8df564974078e2826db5f496a286d6e",
+   "since": "2026-12-30"
   }
  }
 }

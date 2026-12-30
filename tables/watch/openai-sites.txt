@@ -1,0 +1,2 @@
+up to 100 `allowed_domains
+up to 100 `blocked_domains
