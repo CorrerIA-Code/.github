@@ -5,6 +5,9 @@
  "https://affiliate.shopee.com.br/": [
   "apps/economia/web/markup/integrations.html"
  ],
+ "https://ai.google.dev/gemini-api/docs/pricing": [
+  "docs/topics/correria/ai-keys.md"
+ ],
  "https://airlabs.co/": [
   "apps/cronologia/frontend/src/screens/family/away.js"
  ],
@@ -34,7 +37,6 @@
   "docs/topics/correria/outside-services.md"
  ],
  "https://avisos.inmet.gov.br": [
-  "apps/cronologia/frontend/src/screens/calendar/weather-ui.js",
   "docs/topics/cronologia/calendar-alerts.md"
  ],
  "https://azure.microsoft.com/pricing/purchase-options/azure-account": [
@@ -189,9 +191,6 @@
  "https://developers.facebook.com/tools/explorer": [
   "apps/economia/web/markup/integrations.html"
  ],
- "https://developers.google.com/maps/billing-and-pricing/pricing": [
-  "apps/economia/web/screens/tables.js"
- ],
  "https://developers.mercadolivre.com.br/devcenter": [
   "apps/economia/web/markup/integrations.html"
  ],
@@ -208,9 +207,6 @@
  ],
  "https://docs.lubelogger.com/Records/Reminders": [
   "docs/topics/cronologia/car-and-cleaner.md"
- ],
- "https://docs.tomtom.com/pricing": [
-  "apps/economia/web/screens/tables.js"
  ],
  "https://github.com/CorrerIA-Code": [
   "shared/web/parts/about.js",
@@ -428,14 +424,10 @@
   "docs/topics/gerencia/cashflow.md"
  ],
  "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos": [
-  "apps/economia/web/screens/tables.js",
   "docs/topics/economia/prices.md"
  ],
  "https://www.gov.br/anvisa/pt-br/assuntos/paf/cruzeiros/dicas-de-saude": [
   "docs/topics/cronologia/medicines.md"
- ],
- "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/perguntas-e-respostas-arquivos/rotulagem-de-alergenicos.pdf": [
-  "apps/economia/web/screens/tables.js"
  ],
  "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil": [
   "docs/topics/cronologia/calendar-alerts.md"
@@ -445,9 +437,6 @@
  ],
  "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/pagamentos-ou-doacoes/despesas-dedutiveis": [
   "docs/topics/gerencia/cashflow.md"
- ],
- "https://www.gov.br/saude/pt-br/composicao/sectics/farmacia-popular": [
-  "apps/economia/web/screens/tables.js"
  ],
  "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf": [
   "docs/topics/cronologia/health.md"
