@@ -44,7 +44,9 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `receipt-portals.json` | Onde cada estado mostra a nota do consumidor pela chave | CorrerIA e InventarIA |
 | `banks.json` | Os bancos mais comuns e a página de ofertas de cada um | GerencIA |
 | `subscriptions.json` | As assinaturas e a página de preços de cada uma | GerencIA |
-| `stores.json` | As lojas da internet e os clubes com frete grátis | EconomIA |
+| `stores.json` | As lojas da internet, os clubes com frete grátis, os endereços que não são loja, os atacadistas, as bandeiras de posto e os laboratórios com dois nomes | EconomIA |
+| `phone-codes.json` | O código de telefone de cada país e os DDDs do Brasil, do libphonenumber, do Google | MemorIA, ResolvIA e o site |
+| `video-sites.json` | Os sites de vídeo e as redes sociais, onde a receita não vem escrita | MemorIA |
 | `known-networks.json` | As redes do Claude e da Cloudflare, para o Avisar acesso estranho | CorrerIA |
 | `browser.json` | A versão do Chrome de hoje, para as páginas que recusam navegador velho | CorrerIA, EconomIA e GerencIA |
 | `ai-errors.json` | As palavras com que se reconhece por que uma IA recusou o pedido | Os oito módulos |
