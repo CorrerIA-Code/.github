@@ -180,6 +180,24 @@
    "url": "https://docs.pluggy.ai/changelog",
    "fingerprint": "2036fa27f1633929d8088ff56a433a3bd1b25828a37a044e26805e93bded36b9",
    "since": "2026-12-29"
+  },
+  "claude-callback": {
+   "title": "Anthropic: para onde o Claude volta depois do login num conector (Callback URLs). O manual também diz, em `docs/topics/correria/mcp.md` do CorrerIA",
+   "url": "https://claude.com/docs/connectors/building/authentication.md",
+   "fingerprint": "924735bf7dd2ece45989e45e98825f1a482e719ad6942ae77e718d72a0ff7762",
+   "since": "2026-12-29"
+  },
+  "tavily-usage": {
+   "title": "Tavily: a rota que diz os créditos da conta. Quem lê é o `apps/correria/app/integrations/tavily.py`",
+   "url": "https://docs.tavily.com/documentation/api-reference/endpoint/usage.md",
+   "fingerprint": "77b9e82b44da686e2d6e4599c19ac4bcd7889a6e8bab5be4b832de34d525ff03",
+   "since": "2026-12-29"
+  },
+  "mercado-livre-condition": {
+   "title": "SerpApi: como a resposta do Mercado Livre separa os novos dos usados. Quem lê é o `shared/python/mercado_livre_condition.py`, no EconomIA e no InventarIA",
+   "url": "https://serpapi.com/mercado-libre-search-api",
+   "fingerprint": "c4b685b7d0763b8f62611018f013ec19080d9bdff15cf27f58212615c8b00bf8",
+   "since": "2026-12-29"
   }
  }
 }
