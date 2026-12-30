@@ -1,10 +1,10 @@
-# Tabelas dos módulos
+# <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/sheet.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;Tabelas dos módulos
 
 O que muda por lei, por lista do governo ou por imposto fica aqui, e não no código dos módulos do [CorrerIA](https://github.com/CorrerIA-Code/CorrerIA).
 
 Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nova. Sem internet, vale a que já está lá.
 
-## IA
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/sparkles.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;IA
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -15,7 +15,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `ai-errors.json` | As palavras com que se reconhece por que uma IA recusou o pedido | Os oito módulos |
 | `speech-privacy.json` | Para onde vai o áudio do Falar | Os oito módulos |
 
-## Compras e lojas
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/shopping-cart.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Compras e lojas
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -30,7 +30,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `suggested-names.json` | Os nomes de milhas, níveis de conta e clubes de loja | EconomIA e GerencIA |
 | `parcel-phrases.json` | As frases com que as lojas falam de uma encomenda por e-mail: comprada, a caminho, saiu para entrega, entregue | CorrerIA |
 
-## Dinheiro
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/wallet.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Dinheiro
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -46,7 +46,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `health-plan.json` | O prazo de reembolso do plano de saúde, da ANS | GerencIA |
 | `domestic-worker.json` | O dia em que vence a guia do eSocial | CronologIA |
 
-## Casa e aparelhos
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/house.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Casa e aparelhos
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -54,14 +54,14 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `appliance-states.json` | O que cada palavra do estado de uma lavadora, secadora, lava-louças ou forno quer dizer: trabalhando, terminou, parado | CronologIA |
 | `peak-hours.json` | A hora mais cara da luz em cada distribuidora | GerencIA |
 
-## Saúde
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/stethoscope.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Saúde
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
 | `vaccines.json` | O Calendário Nacional de Vacinação | CronologIA |
 | `allergens.json` | Os alimentos das alergias, da Anvisa, com as palavras de cada um | CronologIA e EconomIA |
 
-## Agenda e tempo
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/calendar-days.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Agenda e tempo
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -73,7 +73,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `windows-zones.json` | O nome que o Windows e o Outlook dão a cada fuso, lido do Unicode CLDR | Site |
 | `airports.json` | A cidade de cada aeroporto com voo comercial | CorrerIA |
 
-## Filmes, jogos e fotos
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/clapperboard.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Filmes, jogos e fotos
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -84,7 +84,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `video-sites.json` | Os sites de vídeo e as redes sociais, onde a receita não vem escrita | MemorIA |
 | `google-photos.json` | Os dois códigos com que se lê um álbum compartilhado do Google Fotos | CorrerIA |
 
-## Leis e segurança
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/scale.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Leis e segurança
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -92,7 +92,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `scam-signs.json` | Os sites oficiais das marcas que os golpes mais imitam, e os encurtadores de link | CorrerIA |
 | `known-networks.json` | As redes do Claude e da Cloudflare, para o Avisar acesso estranho | CorrerIA |
 
-## Serviços de fora
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/globe.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Serviços de fora
 
 | Tabela | O que tem | Quem usa |
 |---|---|---|
@@ -107,7 +107,7 @@ Cada casa baixa uma cópia por dia e guarda no próprio sistema. Vale a mais nov
 | `push-services.json` | Quem entrega o aviso de cada navegador | O site |
 | `phone-codes.json` | O código de telefone de cada país e os DDDs do Brasil, do libphonenumber, do Google | MemorIA, ResolvIA e o site |
 
-## Como cada uma fica em dia
+## <img src="https://raw.githubusercontent.com/CorrerIA-Code/CorrerIA/main/apps/correria/docs/icons/repeat.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Como cada uma fica em dia
 
 Em cada uma, `updated` é o dia em que foi conferida e `source`, a página oficial de onde veio. O módulo recusa uma tabela com a forma errada e fica com a que tinha.
 
