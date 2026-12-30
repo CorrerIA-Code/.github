@@ -1,4 +1,7 @@
 {
+ "Índices de partida": {
+  "since": "2026-12-29"
+ },
  "Consulta da nota em cada estado": {
   "since": "2026-12-29"
  },
@@ -6,6 +9,9 @@
   "since": "2026-12-29"
  },
  "Tabela FIPE": {
+  "since": "2026-12-29"
+ },
+ "Estabelecimentos de saúde": {
   "since": "2026-12-29"
  },
  "E-mail do UOL": {
