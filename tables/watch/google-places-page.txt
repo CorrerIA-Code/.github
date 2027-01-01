@@ -1,0 +1,2 @@
+API returns at most 20 results on each page
+returns a maximum of 60 results across all pages

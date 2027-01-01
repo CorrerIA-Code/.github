@@ -5,8 +5,14 @@
  "Consulta da nota em cada estado": {
   "since": "2026-12-29"
  },
+ "Preços da luz": {
+  "since": "2026-12-31"
+ },
  "Pagamento da nota fiscal": {
   "since": "2026-12-29"
+ },
+ "O que apareceu de novo": {
+  "since": "2026-12-31"
  },
  "Tabela FIPE": {
   "since": "2026-12-29"

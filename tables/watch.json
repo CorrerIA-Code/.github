@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "pages": {
   "vaccines-instruction": {
    "title": "Instrução Normativa do Calendário Nacional de Vacinação",
@@ -324,6 +324,48 @@
    "url": "https://www.gov.br/aneel/pt-br/assuntos/tarifas/entenda-a-tarifa/postos-tarifarios",
    "fingerprint": "693e752014d2f89aebae2e51fd828c24d8df564974078e2826db5f496a286d6e",
    "since": "2026-12-30"
+  },
+  "google-places-page": {
+   "title": "Google: quantos lugares cabem num pedido por texto e quantos ele dá ao todo (`lojas_texto`)",
+   "url": "https://developers.google.com/maps/documentation/places/web-service/text-search?hl=en",
+   "fingerprint": "84d29d6c63b2459db4329c209b7a0e5a8b22c8ef57371517f152579b484280ce",
+   "since": "2026-12-31"
+  },
+  "google-places-nearby": {
+   "title": "Google: quantos lugares cabem num pedido por perto (`lojas_perto`)",
+   "url": "https://developers.google.com/maps/documentation/places/web-service/nearby-search?hl=en",
+   "fingerprint": "bae69155f0ca4399b46f2644ce3050b2470e2b134129f67cb576737f3ab314ed",
+   "since": "2026-12-31"
+  },
+  "google-routes-size": {
+   "title": "Google: quantas paradas cabem num caminho e quantas lojas num pedido de distância (`rotas` e `distancias`)",
+   "url": "https://developers.google.com/maps/documentation/routes/usage-and-billing?hl=en",
+   "fingerprint": "75391c324b4a9fdcf0d13a1783b586ad705ff52b80f665a0867ac8a423285094",
+   "since": "2026-12-31"
+  },
+  "brave-rate": {
+   "title": "Brave: as buscas por segundo do plano Search (`brave.por_segundo`)",
+   "url": "https://brave.com/search/api/",
+   "fingerprint": "47e0b03bed3ea0666599261c95d5c70dff7877f91c9ee83e4dcbb78bb8e30fa8",
+   "since": "2026-12-31"
+  },
+  "giveaway-stores": {
+   "title": "GamerPower: as lojas que ela conhece",
+   "url": "https://www.gamerpower.com/api-read",
+   "fingerprint": "fa0053338cdf546681295128e35e3af0456bd0ae6b5c6d06ad9d0571e432a9c7",
+   "since": "2026-12-31"
+  },
+  "sensor-attributes": {
+   "title": "Home Assistant: o tamanho dos atributos de um sensor que o histórico guarda (`home_assistant.atributos_bytes`)",
+   "url": "https://raw.githubusercontent.com/home-assistant/core/dev/homeassistant/components/recorder/db_schema.py",
+   "fingerprint": "0306d67a69ad468f0eaae9fdcdef51a5e162a63d664e9ba158a697d207be26bf",
+   "since": "2026-12-31"
+  },
+  "claude-fallback": {
+   "title": "Anthropic: as versões da reserva automática do Claude (o `FALLBACK_BETA` do `provider_apis.py`, no CorrerIA)",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback.md",
+   "fingerprint": "19c5ef0cde3a864b17f6ac1b202e2145fbdc4afc7300664b4447abbb9809e8a1",
+   "since": "2026-12-31"
   }
  }
 }

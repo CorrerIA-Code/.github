@@ -1,0 +1,2 @@
+intermediate waypoints per ComputeRoutes request is 25
+elements per ComputeRouteMatrix request otherwise is 625
