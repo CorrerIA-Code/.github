@@ -20,6 +20,12 @@
  "Versões das APIs, IBGE (o mapa)": {
   "since": "2026-12-30"
  },
+ "E-mail do UOL": {
+  "since": "2027-01-02"
+ },
+ "E-mail do BOL": {
+  "since": "2027-01-02"
+ },
  "receipt-portals-qr": {
   "since": "2026-12-29"
  }
